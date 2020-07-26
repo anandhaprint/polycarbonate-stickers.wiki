@@ -1,2 +1,2 @@
 Welcome to the polycarbonate-stickers wiki!
-Polycarbonate stickers are prone to resist and last longspun until machine life. 
+[Polycarbonate stickers](https://aprints.in/polycarbonate-stickers-manufacturer/) are prone to resist and last longspun until machine life. These labels have been into usage drastically due to its material values
